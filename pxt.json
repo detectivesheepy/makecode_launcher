@@ -1,0 +1,16 @@
+
+{
+    "name": "makecode_launcher",
+    "version": "1.0.0",
+    "description": "launch games and stuff i dunno",
+    "dependencies": {
+        "device": "*",
+        "game": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ]
+}
